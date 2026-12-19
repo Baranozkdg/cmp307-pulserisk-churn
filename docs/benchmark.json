@@ -1,0 +1,15 @@
+{
+  "run_id": "run_20261220T192707Z",
+  "total_prediction_documents": 1800,
+  "high_risk_documents": 607,
+  "repeats": 80,
+  "returned_rows": 20,
+  "indexed_avg_ms": 1.699,
+  "unindexed_avg_ms": 4.761,
+  "speedup": 2.8,
+  "top_row": {
+    "customer_id": "C0760",
+    "churn_probability": 0.9455,
+    "risk_band": "high"
+  }
+}

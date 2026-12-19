@@ -1,0 +1,120 @@
+{
+  "run_id": "run_20261220T192707Z",
+  "metrics": {
+    "accuracy": 0.7806,
+    "precision": 0.5872,
+    "recall": 0.6531,
+    "f1": 0.6184,
+    "roc_auc": 0.8157
+  },
+  "confusion_matrix": [
+    [
+      217,
+      45
+    ],
+    [
+      34,
+      64
+    ]
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\n           0     0.8645    0.8282    0.8460       262\n           1     0.5872    0.6531    0.6184        98\n\n    accuracy                         0.7806       360\n   macro avg     0.7258    0.7407    0.7322       360\nweighted avg     0.7890    0.7806    0.7840       360\n",
+  "feature_importances": {
+    "tenure_months": 0.4347,
+    "data_usage_gb": 0.1632,
+    "monthly_charge": 0.1348,
+    "support_calls": 0.1081,
+    "payment_delay_days": 0.0536,
+    "contract_type_month-to-month": 0.0475,
+    "auto_pay": 0.0329,
+    "contract_type_one-year": 0.015,
+    "contract_type_two-year": 0.0102
+  },
+  "dataset_size": 1800,
+  "risk_band_counts": {
+    "low": 679,
+    "high": 607,
+    "medium": 514
+  },
+  "sample_predictions": [
+    {
+      "run_id": "run_20261220T192707Z",
+      "customer_id": "C0760",
+      "churn_probability": 0.9455,
+      "predicted_churn": 1,
+      "risk_band": "high",
+      "actual_churn": 1
+    },
+    {
+      "run_id": "run_20261220T192707Z",
+      "customer_id": "C0221",
+      "churn_probability": 0.9417,
+      "predicted_churn": 1,
+      "risk_band": "high",
+      "actual_churn": 1
+    },
+    {
+      "run_id": "run_20261220T192707Z",
+      "customer_id": "C0500",
+      "churn_probability": 0.9343,
+      "predicted_churn": 1,
+      "risk_band": "high",
+      "actual_churn": 1
+    },
+    {
+      "run_id": "run_20261220T192707Z",
+      "customer_id": "C0922",
+      "churn_probability": 0.9271,
+      "predicted_churn": 1,
+      "risk_band": "high",
+      "actual_churn": 1
+    },
+    {
+      "run_id": "run_20261220T192707Z",
+      "customer_id": "C0709",
+      "churn_probability": 0.9248,
+      "predicted_churn": 1,
+      "risk_band": "high",
+      "actual_churn": 1
+    },
+    {
+      "run_id": "run_20261220T192707Z",
+      "customer_id": "C1734",
+      "churn_probability": 0.9183,
+      "predicted_churn": 1,
+      "risk_band": "high",
+      "actual_churn": 1
+    },
+    {
+      "run_id": "run_20261220T192707Z",
+      "customer_id": "C0638",
+      "churn_probability": 0.9177,
+      "predicted_churn": 1,
+      "risk_band": "high",
+      "actual_churn": 1
+    },
+    {
+      "run_id": "run_20261220T192707Z",
+      "customer_id": "C0072",
+      "churn_probability": 0.9173,
+      "predicted_churn": 1,
+      "risk_band": "high",
+      "actual_churn": 1
+    },
+    {
+      "run_id": "run_20261220T192707Z",
+      "customer_id": "C0133",
+      "churn_probability": 0.9167,
+      "predicted_churn": 1,
+      "risk_band": "high",
+      "actual_churn": 1
+    },
+    {
+      "run_id": "run_20261220T192707Z",
+      "customer_id": "C1197",
+      "churn_probability": 0.9162,
+      "predicted_churn": 1,
+      "risk_band": "high",
+      "actual_churn": 1
+    }
+  ]
+}
