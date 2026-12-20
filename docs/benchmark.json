@@ -1,12 +1,12 @@
 {
-  "run_id": "run_20261220T192707Z",
-  "total_prediction_documents": 1800,
+  "run_id": "run_20261220T200358Z",
+  "total_prediction_documents": 3600,
   "high_risk_documents": 607,
   "repeats": 80,
   "returned_rows": 20,
-  "indexed_avg_ms": 1.699,
-  "unindexed_avg_ms": 4.761,
-  "speedup": 2.8,
+  "indexed_avg_ms": 0.748,
+  "unindexed_avg_ms": 2.634,
+  "speedup": 3.52,
   "top_row": {
     "customer_id": "C0760",
     "churn_probability": 0.9455,
